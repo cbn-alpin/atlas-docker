@@ -15,6 +15,6 @@ pour les tables de GeoNature.
 - Si nécessaire personnaliser votre Atlas (CSS, territoire, templates, images, ...) dans le dossier `data/atlas/custom/` (voir documentation de l'Atlas).
 
 ## Installation de la base de données
-- Mettre à `true` les 2 variables `ATLAS_INSTALL_SCHEMA` et `ATLAS_RESET_SCHEMA` de votre fichier `.env`.
+- Mettre à `true` la variable `ATLAS_DROP_SCHEMA` de votre fichier `.env`.
 - Lancer l'insllation en démarrant le container : `docker compose up`
-- Une fois l'installation terminé mettre `ATLAS_RESET_SCHEMA` à `false` dans le fichier `.env`.
+- Une fois l'installation terminé mettre `ATLAS_DROP_SCHEMA` à `false` dans le fichier `.env`.
